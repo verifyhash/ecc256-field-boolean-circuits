@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these Curve25519 and secp256k1 prime-field Boolean circuits, please cite this release."
+title: "Curve25519 (GF(2^255-19)) and secp256k1 (GF(2^256-2^32-977)) Zero-NOT Prime-Field Boolean Circuits (20 Circuits: ModMul 57,205A / AD=40, ModSqr 33,041A / AD=39, ModAdd/Sub AD=10)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ecc256-field-boolean-circuits"

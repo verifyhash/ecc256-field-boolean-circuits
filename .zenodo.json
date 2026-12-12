@@ -1,0 +1,26 @@
+{
+  "title": "Curve25519 (GF(2^255-19)) and secp256k1 (GF(2^256-2^32-977)) Zero-NOT Prime-Field Boolean Circuits (20 Circuits: ModMul 57,205A / AD=40, ModSqr 33,041A / AD=39, ModAdd/Sub AD=10)",
+  "upload_type": "software",
+  "description": "<p>Twenty verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} implementing exact canonical prime-field arithmetic (ModAdd, ModSub, ModNeg, ModSqr, ModMul) for Curve25519/Ed25519 (p = 2^255 - 19) and secp256k1 (p = 2^256 - 2^32 - 977) across both minimal-AND recursive Karatsuba and minimal-AND-depth carry-save Wallace profiles. Highlights: Curve25519 ModSqr at 33,041 AND (min_and) and AD=39 / GD=89 (min_ad); Curve25519 ModMul at 57,205 AND (min_and) and AD=40 / GD=94 (min_ad); secp256k1 ModSqr at 34,582 AND and AD=46; secp256k1 ModMul at 58,750 AND and AD=48; and ModAdd/ModSub at 762-767 AND (min_and) and AD=10 / GD=22-23 (min_ad).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Curve25519",
+    "Ed25519",
+    "secp256k1",
+    "elliptic curve",
+    "prime field",
+    "Boolean circuit",
+    "Karatsuba",
+    "Wallace tree",
+    "Solinas reduction",
+    "MPC",
+    "FHE",
+    "AND-depth"
+  ],
+  "version": "1.0.0"
+}
